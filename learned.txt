@@ -1,0 +1,5 @@
+1. how to clone repo
+2. code name git
+3. make push and pull
+4. hakona matata
+5. seki wike
